@@ -7,3 +7,4 @@ def demander_rejouer():
         if reponse in ("n", "non"):
             return False
         print("Reponds par o ou n.")
+    print("eh we tonton")
