@@ -1,1 +1,4 @@
+def KRRPAWWW(valeur):
+  if valeur >= 19:
+    print("KRRRR KRRR PAW PAW PAW")
 
