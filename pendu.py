@@ -146,6 +146,16 @@ def afficher_mot(mot, lettres_trouvees):
     """Affiche les lettres trouvees et masque les autres."""
     return " ".join(lettre if lettre in lettres_trouvees else "_" for lettre in mot)
 
+def demander_rejouer():
+    """Demande au joueur s'il veut rejouer (o/n)."""
+    while True:
+        reponse = input("Veux-tu rejouer ? (o/n) : ").strip().lower()
+        if reponse in ("o", "oui"):
+            return True
+        if reponse in ("n", "non"):
+            return False
+        print("Reponds par o ou n.")
+
 
 def jouer():
     mot = random.choice(MOTS)
