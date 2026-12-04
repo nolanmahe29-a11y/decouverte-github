@@ -1,5 +1,4 @@
 def demander_rejouer():
-    """Demande au joueur s'il veut rejouer (o/n)."""
     while True:
         reponse = input("Veux-tu rejouer ? (o/n) : ").strip().lower()
         if reponse in ("o", "oui"):
