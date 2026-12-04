@@ -14,6 +14,7 @@ MOTS = [
     "chanson",
     "avion",
     "arbre",
+    "arabe",
     "bateau",
     "ballon",
     "cadeau",
