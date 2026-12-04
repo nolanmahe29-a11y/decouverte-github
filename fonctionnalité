@@ -1,4 +1,9 @@
-def KRRPAWWW(valeur):
-  if valeur >= 19:
-    print("KRRRR KRRR PAW PAW PAW")
-
+def demander_rejouer():
+    """Demande au joueur s'il veut rejouer (o/n)."""
+    while True:
+        reponse = input("Veux-tu rejouer ? (o/n) : ").strip().lower()
+        if reponse in ("o", "oui"):
+            return True
+        if reponse in ("n", "non"):
+            return False
+        print("Reponds par o ou n.")
